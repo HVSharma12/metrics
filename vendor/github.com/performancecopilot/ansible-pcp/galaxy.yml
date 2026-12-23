@@ -2,7 +2,7 @@
 ### REQUIRED
 namespace: performancecopilot
 name: metrics
-version: 2.4.2
+version: 2.5.0
 readme: README.md
 authors:
   - Jan Kurik <jkurik@redhat.com>
@@ -33,19 +33,20 @@ tags:
   - redis
   - pcp
 build_ignore:
-  - .ansible-lint
+  - .ansible
   - .github
   - .gitignore
   - .lgtm.yml
   - .yamllint.yml
   - .yamllint_defaults.yml
   - ansible_pytest_extra_requirements.txt
+  - build
   - custom_requirements.txt
   - molecule_extra_requirements.txt
   - pylint_extra_requirements.txt
   - pytest_extra_requirements.txt
-  - tests
   - tox.ini
 
 dependencies:
   ansible.posix: '*'  # for rpm-ostree
+  community.general: '*'  # for zypper
